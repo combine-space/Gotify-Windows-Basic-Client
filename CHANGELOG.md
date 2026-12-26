@@ -80,9 +80,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Message timestamps
 
-[Unreleased]: https://github.com/combine-space/Gotify-Windows-Basic-Client/compare/v1.2.1...HEAD
-[1.2.1]: https://github.com/combine-space/Gotify-Windows-Basic-Client/compare/v1.2.0...v1.2.1
-[1.2.0]: https://github.com/combine-space/Gotify-Windows-Basic-Client/compare/v1.1.0...v1.2.0
-[1.1.0]: https://github.com/combine-space/Gotify-Windows-Basic-Client/compare/v1.0.1...v1.1.0
-[1.0.1]: https://github.com/combine-space/Gotify-Windows-Basic-Client/compare/v1.0.0...v1.0.1
-[1.0.0]: https://github.com/combine-space/Gotify-Windows-Basic-Client/releases/tag/v1.0.0
+[Unreleased]: https://github.com/combine-space/gotify-desktop-client/compare/v1.2.1...HEAD
+[1.2.1]: https://github.com/combine-space/gotify-desktop-client/compare/v1.2.0...v1.2.1
+[1.2.0]: https://github.com/combine-space/gotify-desktop-client/compare/v1.1.0...v1.2.0
+[1.1.0]: https://github.com/combine-space/gotify-desktop-client/compare/v1.0.1...v1.1.0
+[1.0.1]: https://github.com/combine-space/gotify-desktop-client/compare/v1.0.0...v1.0.1
+[1.0.0]: https://github.com/combine-space/gotify-desktop-client/releases/tag/v1.0.0

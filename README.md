@@ -23,7 +23,7 @@ Native Windows client in C# WPF to receive notifications from a Gotify server.
 
 ### Option 1: Download a release
 
-1. Download the latest `GotifyClient-vX.Y.Z-win-x64.zip` from the [Releases page](https://github.com/combine-space/Gotify-Windows-Basic-Client/releases)
+1. Download the latest `GotifyClient-vX.Y.Z-win-x64.zip` from the [Releases page](https://github.com/combine-space/gotify-desktop-client/releases)
 2. Extract the whole zip into a folder
 3. Run `GotifyClient.exe`
 
@@ -121,6 +121,8 @@ See [CHANGELOG.md](CHANGELOG.md) for the release history. It follows [Keep a Cha
 ## Credits
 
 This is an unofficial, community-built client and is not affiliated with the Gotify project.
+
+Based on the C# client by [Linkatplug](https://github.com/Linkatplug/Gotify-Windows-Basic-Client), which has since been rewritten in Rust.
 
 The Gotify logo is used under the [Creative Commons Attribution 4.0 International License](https://github.com/gotify/logo) (c) gotify/logo contributors.
 
